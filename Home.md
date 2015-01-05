@@ -13,3 +13,11 @@ An update site for Eclipse is provided at http://rainerschuster.github.io/webidl
 
 ## Complete Bundle
 An Eclipse bundle with preinstalled webidl plugin can be downloaded under https://github.com/rainerschuster/webidl-eclipse/releases
+
+# Getting Started
+1. Download bundle from the release section
+2. Extract downloaded bundle
+3. Start webidl
+4. Choose a workspace
+5. Create a new WebIDL project (File -> New -> WebIDL Project)
+6. Add webidl.idl and typedarray.idl Option: clone sample repo
