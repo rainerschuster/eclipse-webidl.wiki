@@ -26,4 +26,4 @@ An Eclipse bundle with preinstalled webidl plugin can be downloaded under https:
 Note: The files webidl.idl and typedarray.idl will be required for most projects since they define core constructs.
 
 # Screenshots
-![](https://github.com/rainerschuster/webidl-eclipse/tree/master/docs/images/screenshot01.png)
+![Screenshot 01](https://github.com/rainerschuster/webidl-eclipse/blob/master/docs/images/screenshot01.png)
