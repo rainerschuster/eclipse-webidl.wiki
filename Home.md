@@ -23,3 +23,6 @@ An Eclipse bundle with preinstalled webidl plugin can be downloaded under https:
 6. Alternative: Import the sample repository project from https://github.com/rainerschuster/sample-webidl-repo (File -> Import -> Git -> Projects from Git)
 
 Note: The files webidl.idl and typedarray.idl will be required for most projects since they define core constructs.
+
+# Screenshots
+![](https://github.com/rainerschuster/webidl-eclipse/tree/master/docs/images/screenshot01.png)
