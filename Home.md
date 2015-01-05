@@ -6,10 +6,11 @@ This project provides [Xtext](http://eclipse.org/Xtext/) based tools to support 
 
 ## Prerequisites
 * **Java 7** is required, but **[Java 8](http://www.oracle.com/technetwork/java/javase/downloads/)** is highly recommended!
-* [Eclipse Luna (4.4.1)](http://www.eclipse.org/downloads/) or higher
 
 ## Eclipse Update Site
 An update site for Eclipse is provided at http://rainerschuster.github.io/webidl-eclipse/updatesite/repository/
+
+[Eclipse Luna (4.4.1)](http://www.eclipse.org/downloads/) or higher is required.
 
 ## Complete Bundle
 An Eclipse bundle with preinstalled webidl plugin can be downloaded under https://github.com/rainerschuster/webidl-eclipse/releases
