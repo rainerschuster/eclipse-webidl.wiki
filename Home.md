@@ -25,5 +25,8 @@ An Eclipse bundle with preinstalled webidl plugin can be downloaded under https:
 
 Note: The files webidl.idl and typedarray.idl will be required for most projects since they define core constructs.
 
+## Create new Web IDL Files
+To create new files just select File -> New -> File and enter some name like "Hello.idl" then press "Finish". Make sure to add the correct extensions ".idl", otherwise the IDE won't recognize it as a Web IDL file. Also make sure to select the "src" folder.
+
 # Screenshots
 ![Screenshot 01](https://github.com/rainerschuster/eclipse-webidl/blob/master/docs/images/screenshot01.png)
