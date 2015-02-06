@@ -2,6 +2,16 @@ Welcome to the eclipse-webidl wiki!
 
 This project provides [Xtext](http://eclipse.org/Xtext/) based tools to support working with [Web IDL](http://heycam.github.io/webidl/).
 
+Some of the features are:
+* Syntax Coloring
+* Content Assist
+* Outline View
+* Find Usages
+* Refactor Renaming
+* Jump to Definition
+* Validation (lots of requirements are checked)
+* ... and many more
+
 # Installation
 
 ## Prerequisites
