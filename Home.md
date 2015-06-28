@@ -20,7 +20,7 @@ Some of the features are:
 ## Eclipse Update Site
 An update site for Eclipse is provided at http://rainerschuster.github.io/eclipse-webidl/updatesite/repository/
 
-[Eclipse Luna (4.4.1)](http://www.eclipse.org/downloads/) or higher is required.
+[Eclipse Mars (4.5)](http://www.eclipse.org/downloads/) or higher is required.
 
 ## Complete Bundle
 An Eclipse bundle with preinstalled webidl plugin can be downloaded under https://github.com/rainerschuster/eclipse-webidl/releases
